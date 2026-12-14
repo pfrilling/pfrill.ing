@@ -13,7 +13,7 @@ permissions:
 jobs:
   test:
     name: End to End testing.
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     env:
       UPSUN_PROJECT_ID: ${{ secrets.UPSUN_PROJECT_ID }}
       UPSUN_CLI_TOKEN: ${{ secrets.UPSUN_API_TOKEN }}
